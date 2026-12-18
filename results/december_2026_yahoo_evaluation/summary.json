@@ -1,0 +1,42 @@
+{
+  "target_month": "2026-12",
+  "source": "Yahoo Finance saved chart API adjusted close",
+  "return_dates": [
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07"
+  ],
+  "return_anchor_date": "2026-11-30",
+  "price_count": 48,
+  "n_returns": 5,
+  "asset": "SPY",
+  "actual_rms_decimal": 0.008835038669067765,
+  "closest_original_method": "constant",
+  "original_absolute_error_decimal": 1.8092954794574068e-05,
+  "closest_by_archive": {
+    "original": "constant",
+    "august_ewma": "constant",
+    "october_ewma": "constant"
+  },
+  "largest_squared_return_share": 0.5865695758368286,
+  "largest_squared_return_date": "2026-12-04",
+  "input_sha256": "dd7b390d12ce602c19e177e9e29d8a1a95a2b15c8b67a3c14b427c7b912fde4f",
+  "source_manifest_sha256": "c14ceda7db0efcaae82b711a82c34484e8c62a6bf67525c31a19afe34057dd3f",
+  "forecast_sha256": {
+    "original": "6c4fa61869435abd121a997310b6a7aaca8a74a6f566f151b560e2f8e8ed3d71",
+    "august_ewma": "7e7a60af3b44492f565e05dfacdf50828416026cd70151aa0f377d7e210a1ea6",
+    "october_ewma": "4505a7a2734ba91b2bf173cc78e17afffef772fd28e7105d1455bdf204670bda"
+  },
+  "code_sha256": "79dc22e7a98632878ea0a84a835e746ac4106912510eabde7da005778eb9e3db",
+  "raw_provider_rows_verified": 48,
+  "python_version": "3.12.16",
+  "output_sha256": {
+    "adjusted_close.csv": "dd7b390d12ce602c19e177e9e29d8a1a95a2b15c8b67a3c14b427c7b912fde4f",
+    "daily_log_returns.csv": "846f05efc385c6e078392ba066bef0f03630b45ea949de67fcedf67cee766368",
+    "etf_observed_profile.csv": "a3f8d106039585ad22a14f450534a73cd04e4f7f25c176ef9fac30bbab8940a9",
+    "forecast_errors.csv": "c8be97b5d8b3e6f5ec18f7724aafee50604e360558c727f2b717bc81c4c44583",
+    "source_audit.csv": "5d2586b86c4b97f2566cc90e57e0b196cac9b540f1c69cb3c80336333b0567ff"
+  }
+}

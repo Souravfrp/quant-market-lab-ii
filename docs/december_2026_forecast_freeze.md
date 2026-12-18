@@ -1,5 +1,7 @@
 # December 2026 — SPY risk forecast | At a glance
 
+**My update — 18 December 2026:** I evaluated the original December forecasts against the full-precision Yahoo snapshot. I obtained an observed daily RMS of 0.8835%; the original constant baseline was closest, with an absolute error of 0.0018 pp. I link the [completed December evaluation](november_december_2026_evaluation.md#december-what-i-observed) and [results](../results/december_2026_yahoo_evaluation/). I retain the pre-window forecast record below without revising its values.
+
 > **Research outcome:** I published December forecasts **before the target period**. The forecasts are **frozen**, not yet scored. In the two earlier evaluation windows, October was more accurate than November; November's source reconciliation is still provisional.
 
 | What a reader should know | Result |

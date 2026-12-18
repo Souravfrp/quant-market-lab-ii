@@ -1,0 +1,22 @@
+{
+  "source": "My saved completed-window output CSVs",
+  "plot_code_sha256": "b4435a09d2865fd9a257718a849db0ebf6ecf576ab081b390347ff65ff98ef29",
+  "input_sha256": {
+    "results/october_december_2026_comparison/original_forecast_errors.csv": "5dd4ef78b2dd01be3e61218f39fce4b1eecd1b756bde7b3b462d8856c034f15b",
+    "results/october_december_2026_comparison/all_forecast_errors.csv": "9f14554a22db447dec92d70de9177bec9e339020b802a4b847ec41c460d0a818",
+    "results/october_december_2026_comparison/observed_windows.csv": "ba175a4de87b977d36b67ff7c2e6c690e5b25dc3c60c7f1072045de1a1b7a750",
+    "results/november_2026_yahoo_reconciliation/daily_log_returns.csv": "530f576e7cd5509e8f7f129a51643541f0aff05c012a22875d5d7fb686eaa6da",
+    "results/november_2026_yahoo_reconciliation/forecast_errors.csv": "82969a6dc2e845bf5cb7218994ae36a377efcc580d3ea2ffedbd56cad772d0ce",
+    "results/november_2026_yahoo_reconciliation/etf_observed_profile.csv": "6014ed27e5569c6548cd95422c6fc042665d5331b340b003d946a09825fd97d5",
+    "results/december_2026_yahoo_evaluation/daily_log_returns.csv": "846f05efc385c6e078392ba066bef0f03630b45ea949de67fcedf67cee766368",
+    "results/december_2026_yahoo_evaluation/forecast_errors.csv": "c8be97b5d8b3e6f5ec18f7724aafee50604e360558c727f2b717bc81c4c44583",
+    "results/december_2026_yahoo_evaluation/etf_observed_profile.csv": "a3f8d106039585ad22a14f450534a73cd04e4f7f25c176ef9fac30bbab8940a9"
+  },
+  "figure_sha256": {
+    "december_2026_evaluation.png": "f39ecaacf00f4c817ab3ba344b1320912239f36b4eb0561d506f5ddac48b8980",
+    "ewma_cutoff_comparison.png": "30a6e73a5daa5ece7b83deb8dd08b65064e34e52915f5f7ba5469faaa03c1488",
+    "november_2026_evaluation.png": "feac30091b2065c9eb72a930c942d00bb0a505e4bfabed5ad34e8a8f702d08c3",
+    "original_three_window_comparison.png": "12537a495af56bf968596dd8f1bf7be6b1d4866110f74b0863a4406f36201218"
+  },
+  "matplotlib_version": "3.10.8"
+}

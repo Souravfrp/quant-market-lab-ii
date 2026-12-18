@@ -1,0 +1,52 @@
+{
+  "target_month": "2026-11",
+  "source": "Yahoo Finance saved chart API adjusted close",
+  "return_dates": [
+    "2026-11-02",
+    "2026-11-03",
+    "2026-11-04",
+    "2026-11-05",
+    "2026-11-06"
+  ],
+  "return_anchor_date": "2026-10-30",
+  "price_count": 48,
+  "n_returns": 5,
+  "asset": "SPY",
+  "actual_rms_decimal": 0.021649522255435316,
+  "closest_original_method": "constant",
+  "original_absolute_error_decimal": 0.012852773773427712,
+  "closest_by_archive": {
+    "original": "constant",
+    "august_ewma": "constant",
+    "october_ewma": "constant"
+  },
+  "largest_squared_return_share": 0.867677446003682,
+  "largest_squared_return_date": "2026-11-05",
+  "input_sha256": "957a823accb4507d58ba9166dbd5a0b31e50e7d7d5dea6c66e75d639bef3b110",
+  "source_manifest_sha256": "c14ceda7db0efcaae82b711a82c34484e8c62a6bf67525c31a19afe34057dd3f",
+  "forecast_sha256": {
+    "original": "6c4fa61869435abd121a997310b6a7aaca8a74a6f566f151b560e2f8e8ed3d71",
+    "august_ewma": "7e7a60af3b44492f565e05dfacdf50828416026cd70151aa0f377d7e210a1ea6",
+    "october_ewma": "4505a7a2734ba91b2bf173cc78e17afffef772fd28e7105d1455bdf204670bda"
+  },
+  "code_sha256": "79dc22e7a98632878ea0a84a835e746ac4106912510eabde7da005778eb9e3db",
+  "raw_provider_rows_verified": 48,
+  "python_version": "3.12.16",
+  "earlier_rounded_source_sha256": {
+    "adjusted_close.csv": "c8216d585a60f9547ee7acfb535a42d6f976319547176e15be00cb8b962dc5b6",
+    "uso_adjusted_close_displayed_2026-11-23.csv": "9845f12031443c0f7d21009e6760469600a34ac4cfc5b6c305aa199c16c1cf26"
+  },
+  "earlier_rounded_price_count": 12,
+  "earlier_rounded_matches": 12,
+  "earlier_rounded_not_archived_count": 36,
+  "prior_rounded_spy_rms_decimal": 0.021649520303596678,
+  "rms_difference_decimal": 1.9518386386307984e-09,
+  "output_sha256": {
+    "adjusted_close.csv": "957a823accb4507d58ba9166dbd5a0b31e50e7d7d5dea6c66e75d639bef3b110",
+    "daily_log_returns.csv": "530f576e7cd5509e8f7f129a51643541f0aff05c012a22875d5d7fb686eaa6da",
+    "etf_observed_profile.csv": "6014ed27e5569c6548cd95422c6fc042665d5331b340b003d946a09825fd97d5",
+    "forecast_errors.csv": "82969a6dc2e845bf5cb7218994ae36a377efcc580d3ea2ffedbd56cad772d0ce",
+    "source_audit.csv": "6115a907dbdddc463a645623405f38e730a56384b7b88e3b0d580f850aa665ba",
+    "source_comparison.csv": "e27655d40379cf69d921bbb63d87797b9644e49f43d3d7645caf130c9b660146"
+  }
+}

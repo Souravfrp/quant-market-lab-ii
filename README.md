@@ -1,38 +1,33 @@
 # Quant Market Lab II — Signal Processing & Prospective Forecasting
 
-## Research results at a glance — updated 23 November 2026
+## My research results at a glance — 18 December 2026
 
-**What I did:** I built and froze forecasts of SPY's five-session daily return RMS, then compared the predictions with later prices. The model predictions were not revised after observing the outcomes.
+**What I did:** I froze forecasts of SPY's five-session daily log-return RMS before the target windows, then evaluated the recorded forecasts against full-precision, archived Yahoo Finance adjusted closes. I kept the predictions unchanged and verified their source fingerprints.
 
-**What I found:** **October was more accurate than November for all three original models.** I report the larger November errors rather than hiding a negative result.
+**What I found:** October's Rolling-20 forecast was closest. November exposed large errors across all original models. December's constant baseline was very close to the observed value. I report all three outcomes rather than select favorable examples.
 
-| Prospective evaluation | October 1–7 | November 2–6 |
-|---|---:|---:|
-| Observed five-session daily RMS | **0.5263%** | **2.1650%** (provisional) |
-| Closest original model | **Rolling-20** | **Constant** |
-| Smallest absolute forecast error | **0.0517 percentage points** | **1.2853 percentage points** |
-| Source status | Full-precision Yahoo SPY reconciliation archived | Cent-rounded prices; full-precision Yahoo API reconciliation pending |
+| Five-session window | October 1–7 | November 2–6 | December 1–7 |
+|---|---:|---:|---:|
+| Observed daily RMS | **0.5263%** | **2.1650%** | **0.8835%** |
+| Closest original method | Rolling-20 | Constant | Constant |
+| Smallest absolute error (pp) | 0.0517 | 1.2853 | 0.0018 |
+| Source status | Archived Yahoo reconciliation | Full-precision Yahoo verified | Full-precision Yahoo verified |
 
-```mermaid
-xychart-beta
-    title "Best original-model forecast error — lower is better"
-    x-axis ["October", "November (provisional)"]
-    y-axis "Absolute error (percentage points)" 0 --> 1.5
-    bar [0.0517, 1.2853]
-```
+![My comparison of three completed five-session windows](results/figures/nov_dec_2026/original_three_window_comparison.png)
 
-**How I interpret this:** The November window had much larger daily movements, and every original forecast underestimated their magnitude. The evaluation measures **movement size, not market direction, trading profit or whole-month volatility**. Two prospective windows cannot establish a consistently superior model.
+I compare the original three forecasts on the same information cutoff (August 31). Ridge has the lowest descriptive three-window MAE, while Constant has the lowest RMSE. I also score two separate EWMA archives on the matched November and December windows: the later cutoff improves Rolling-20 and standalone EWMA errors, but not the other three methods. Three windows cannot establish a consistently better model.
 
-| Research status on 23 November | At a glance |
+### My research evidence
+
+| What I demonstrate | Evidence |
 |---|---|
-| October | **Fully reconciled** SPY evaluation |
-| November SPY | **Provisional** rounded-price evaluation; full-precision Yahoo API snapshot not archived |
-| November eight-ETF descriptive comparison | **Incomplete reconciliation**; I have recovered the six previously missing USO cent-rounded adjusted closes, but I have not completed a full-precision eight-ETF source audit |
-| December | **Forecasts frozen, evaluation pending** after the December 7 US market close |
+| Completed November reconciliation and December evaluation | [Detailed report and calculations](docs/november_december_2026_evaluation.md) |
+| Individual-window evidence | [October](docs/october_2026_baseline_evaluation.md) · [November figure](results/figures/nov_dec_2026/november_2026_evaluation.png) · [December figure](results/figures/nov_dec_2026/december_2026_evaluation.png) |
+| Separate signal experiment | [EWMA cutoff comparison](results/figures/nov_dec_2026/ewma_cutoff_comparison.png) |
+| Reproducible calculations | [Evaluation code](src/evaluate_november_december_2026.py) · [Tests](tests/test_november_december_evaluation.py) · [All results](results/october_december_2026_comparison/) |
+| Source integrity | [November and December raw Yahoo files](data/raw/yahoo_2026-12-18/) · [Exact source requests and hashes](data/raw/yahoo_2026-12-18/manifest.json) · [Frozen forecast archive](forecasts/2026-09-30-v0.1/) |
 
-**Where to look:** [October evaluation](docs/october_2026_baseline_evaluation.md) · [November evaluation and USO recovery](docs/november_2026_evaluation.md) · [December frozen forecasts](docs/december_2026_forecast_freeze.md) · [USO six-price input (rounded)](results/november_2026/uso_adjusted_close_displayed_2026-11-23.csv)
-
-**Data and integrity note:** The USO dates, October 30 and November 2–6, are now available at cent precision from [Stock Analysis (S&P Global Market Intelligence)](https://stockanalysis.com/etf/uso/history/) and are consistent with accessible [Yahoo Finance historical listings](https://finance.yahoo.com/quote/USO/history/). This is **not** an archived, full-precision Yahoo provider response. The original frozen forecasts and October calculations have not been modified. Below I retain earlier dated research notes as historical records; their statements about which future outcomes were pending reflect what was known when they were written.
+I verified 96/96 November and December adjusted prices against the saved 16 provider responses, including all eight ETFs. All 12 earlier archived rounded SPY and USO prices agree to cents; the other 36 earlier rounded prices are not archived for independent comparison. I ran the complete 34-test suite. I measure movement magnitude, not direction, trading profitability or whole-month volatility. I preserve the older dated notes below as historical records; their pending-status statements no longer describe the latest evaluation.
 
 ---
 

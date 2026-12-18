@@ -1,5 +1,7 @@
 # My November 2026 SPY evaluation — provisional
 
+**My update — 18 December 2026:** I completed the full-precision Yahoo evaluation of SPY and the eight-ETF source-to-panel audit. I verified the 12 earlier archived rounded SPY and USO prices; 36 earlier rounded values are not archived. My [completed evaluation](november_december_2026_evaluation.md#november-what-i-observed) and [new results](../results/november_2026_yahoo_reconciliation/) supersede the provisional status below. I keep the earlier report unchanged as a dated record.
+
 ## Data-access update — 23 November 2026
 
 **I recovered the previously missing USO price dates, but I have not finished the full Yahoo source reconciliation.** USO is part of my **descriptive eight-ETF comparison**, not an extra frozen forecasting target. My original frozen forecasts score **SPY only**.

@@ -1,0 +1,24 @@
+{
+  "source": "October archived Yahoo reconciliation and December 18 Yahoo snapshots",
+  "scope": "Original 3 methods, 3 five-session windows; separate EWMA archives, 2 matched windows each.",
+  "source_sha256": {
+    "results/october_2026_yahoo_reconciliation/summary.json": "75fee83618a6e618bbe694824b9ce217874606bb8cda85bcd463f4d896381efa",
+    "results/october_2026_yahoo_reconciliation/adjusted_close.csv": "b52c7613359d9d03cee7ef4866e6890aeabf52e8619b382e99424f0faeeb6518",
+    "data/raw/yahoo_2026-12-18/manifest.json": "c14ceda7db0efcaae82b711a82c34484e8c62a6bf67525c31a19afe34057dd3f",
+    "data/raw/yahoo_2026-12-18/november_2026/adjusted_close.csv": "957a823accb4507d58ba9166dbd5a0b31e50e7d7d5dea6c66e75d639bef3b110",
+    "data/raw/yahoo_2026-12-18/december_2026/adjusted_close.csv": "dd7b390d12ce602c19e177e9e29d8a1a95a2b15c8b67a3c14b427c7b912fde4f"
+  },
+  "forecast_sha256": {
+    "original": "6c4fa61869435abd121a997310b6a7aaca8a74a6f566f151b560e2f8e8ed3d71",
+    "august_ewma": "7e7a60af3b44492f565e05dfacdf50828416026cd70151aa0f377d7e210a1ea6",
+    "october_ewma": "4505a7a2734ba91b2bf173cc78e17afffef772fd28e7105d1455bdf204670bda"
+  },
+  "code_sha256": "79dc22e7a98632878ea0a84a835e746ac4106912510eabde7da005778eb9e3db",
+  "output_sha256": {
+    "all_forecast_errors.csv": "9f14554a22db447dec92d70de9177bec9e339020b802a4b847ec41c460d0a818",
+    "descriptive_aggregate_errors.csv": "34d1bfcca1e2127382888aac4eb7d69b9db85d70d0f28763e953b430e09127bb",
+    "etf_observed_profiles.csv": "4c7c410ba46c0082422b6df06f9689b5de8edcff462ba1053d5090c5c38b7e00",
+    "observed_windows.csv": "ba175a4de87b977d36b67ff7c2e6c690e5b25dc3c60c7f1072045de1a1b7a750",
+    "original_forecast_errors.csv": "5dd4ef78b2dd01be3e61218f39fce4b1eecd1b756bde7b3b462d8856c034f15b"
+  }
+}

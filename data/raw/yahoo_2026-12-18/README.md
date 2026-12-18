@@ -1,24 +1,14 @@
-# Yahoo Finance historical evaluation inputs — 18 December 2026
+# My Yahoo Finance historical evaluation inputs — 18 December 2026
 
-Repository: Souravfrp/quant-market-lab-ii
+I preserve the exact Yahoo Finance chart-API responses for my November and December five-session SPY RMS evaluations. I use daily USD adjusted closes from the provider's `chart.result[0].indicators.adjclose[0].adjclose` field, rather than raw closing prices.
 
-Data-only archive for the educational historical forecast evaluation. No forecast or model files have been modified, and no forecast evaluation has been performed.
+## My archived inputs
 
-## Source
-Yahoo Finance Chart API (query1.finance.yahoo.com/v8/finance/chart/{symbol}), daily interval, USD, adjusted-close field:
-chart.result[0].indicators.adjclose[0].adjclose
+- [November six-date price panel](november_2026/adjusted_close.csv): October 30 anchor and November 2–6, six dates × eight symbols.
+- [December six-date price panel](december_2026/adjusted_close.csv): November 30 anchor and December 1, 2, 3, 4, 7, six dates × eight symbols.
+- I preserve eight original JSON responses in each month’s `raw/` directory.
+- I record the precise request URLs, retrieval timestamps, currencies, dates, counts and SHA-256 hashes in [my data manifest](manifest.json).
 
-The JSON files are exact response bytes. The CSV panels preserve provider numeric precision without rounding to cents. Date labels use the exchange time zone.
+I verify all 16 responses and all 96 adjusted-close values, preserving the provider's numerical precision and exchange-local dates. I compare six prior rounded SPY prices and six prior rounded USO prices for November; all 12 match to cents. I do not claim a historical rounded-price match for the other six assets because their earlier values are not archived.
 
-## Files
-- november_2026/adjusted_close.csv: Oct 30 anchor and Nov 2–6; 6 dates × 8 symbols.
-- december_2026/adjusted_close.csv: Nov 30 anchor and Dec 1, 2, 3, 4, 7; 6 dates × 8 symbols.
-- Each raw/ directory contains eight original provider responses.
-- manifest.json records the exact request URLs, response times, currencies, dates, SHA-256 checksums, and CSV hashes.
-
-## Verification
-All 16 response files downloaded successfully and contained their six exact required dates. There are no missing or non-positive values. All 96 adjusted close values in the CSV panels are equal to their raw response numbers. All response and CSV hashes were rechecked.
-All six November SPY adjusted prices match the previous rounded SPY values to the cent. All six USO adjusted prices match the previously recorded rounded recovery to the cent. No claim of reconciliation with earlier rounded prices for the remaining six symbols is made yet.
-
-## Limitations
-This is a new vendor snapshot; adjusted historical prices can change between retrieval vintages. Provider precision is preserved, not inferred. This directory is an additive data-only snapshot. The existing October evaluation and frozen forecast archives are untouched.
+I use this new download vintage for my [completed November and December evaluation](../../../docs/november_december_2026_evaluation.md). I keep previously frozen model predictions and the earlier October evaluation unchanged. I note that adjusted historical prices can vary between provider download vintages.

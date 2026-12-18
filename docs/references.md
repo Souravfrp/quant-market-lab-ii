@@ -59,3 +59,9 @@ The [signal-method review](signal_processing_methods_review.md#references-and-st
 - [My diagnostic and mathematical notes](autocorrelation_analysis.md), [code](../src/autocorrelation_analysis.py), [ACF table](../results/autocorrelation_2026-10-10/august_acf.csv), [target-overlap table](../results/autocorrelation_2026-10-10/target_overlap_acf.csv), and [input/output manifest](../results/autocorrelation_2026-10-10/manifest.json). The supplied earlier draft motivated this work; its additional AR, PACF, Ljung-Box and claimed test results are not imported as verified findings.
 
 These diagnostics interpret the existing risk experiment. They do not introduce a new forecasting model, demonstrate causation, or establish future accuracy.
+
+## My completed November and December 2026 evaluation — 18 December 2026
+
+- I use the [saved Yahoo Finance 18 December source archive](../data/raw/yahoo_2026-12-18/) and its [manifest](../data/raw/yahoo_2026-12-18/manifest.json) for each exact chart-API request, retrieval timestamp, dates and hash. I use the same adjusted-close field as in the [October Yahoo reconciliation](october_2026_baseline_evaluation.md#full-precision-yahoo-reconciliation).
+- I score the [original v0.1 forecast CSV](../forecasts/2026-09-30-v0.1/forecasts.csv) and the separate [August-cutoff](../forecasts/2026-10-08-ewma-august-original-verified/forecasts.csv) and [October-cutoff](../forecasts/2026-10-08-ewma-october/forecasts.csv) EWMA archives without retraining.
+- I document my calculations, archive commit references, verified input/output hashes and limitations in [my completed-window report](november_december_2026_evaluation.md). I preserve the [calculation code](../src/evaluate_november_december_2026.py), [plotting code](../src/plot_november_december_2026.py) and [test cases](../tests/test_november_december_evaluation.py).

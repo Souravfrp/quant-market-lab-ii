@@ -1,0 +1,406 @@
+{
+  "provider": "Yahoo Finance",
+  "endpoint": "https://query1.finance.yahoo.com/v8/finance/chart/{symbol}",
+  "interval": "1d",
+  "price_field": "chart.result[0].indicators.adjclose[0].adjclose",
+  "assets": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "TLT",
+    "GLD",
+    "USO",
+    "EEM",
+    "VNQ"
+  ],
+  "windows": {
+    "november_2026": {
+      "expected_dates": [
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06"
+      ],
+      "verified_assets": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "TLT",
+        "GLD",
+        "USO",
+        "EEM",
+        "VNQ"
+      ],
+      "observations": 48,
+      "panel": "november_2026/adjusted_close.csv",
+      "panel_sha256": "957a823accb4507d58ba9166dbd5a0b31e50e7d7d5dea6c66e75d639bef3b110"
+    },
+    "december_2026": {
+      "expected_dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "verified_assets": [
+        "SPY",
+        "QQQ",
+        "IWM",
+        "TLT",
+        "GLD",
+        "USO",
+        "EEM",
+        "VNQ"
+      ],
+      "observations": 48,
+      "panel": "december_2026/adjusted_close.csv",
+      "panel_sha256": "dd7b390d12ce602c19e177e9e29d8a1a95a2b15c8b67a3c14b427c7b912fde4f"
+    }
+  },
+  "retrieval_started_at_utc": "2026-12-18T03:46:32.805463+00:00",
+  "records": [
+    {
+      "window": "november_2026",
+      "symbol": "SPY",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1793318400&period2=1794009600&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:46:36.014226+00:00",
+      "file": "november_2026/raw/SPY.json",
+      "sha256": "35ebdadca2fc4f94ff735325ef469798f7b99c3ad9d819013c2984104047d0ae",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06"
+      ],
+      "count": 6
+    },
+    {
+      "window": "november_2026",
+      "symbol": "QQQ",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1793318400&period2=1794009600&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:46:38.910416+00:00",
+      "file": "november_2026/raw/QQQ.json",
+      "sha256": "646c39b3990b5c8c9904eb29d0ca88be8eb48283a14c9bac66a3c84b7434ce3c",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06"
+      ],
+      "count": 6
+    },
+    {
+      "window": "november_2026",
+      "symbol": "IWM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?period1=1793318400&period2=1794009600&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:46:42.516837+00:00",
+      "file": "november_2026/raw/IWM.json",
+      "sha256": "9ffbb4ba39581a9d168a4d1a318f769f0d4cc0a7ab801763886ca88c2c689c14",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06"
+      ],
+      "count": 6
+    },
+    {
+      "window": "november_2026",
+      "symbol": "TLT",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1793318400&period2=1794009600&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:46:45.109076+00:00",
+      "file": "november_2026/raw/TLT.json",
+      "sha256": "84da39e59af8909158de6b8a3306f804be990181769dfd0a53b053f707d1c894",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06"
+      ],
+      "count": 6
+    },
+    {
+      "window": "november_2026",
+      "symbol": "GLD",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1793318400&period2=1794009600&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:46:48.891117+00:00",
+      "file": "november_2026/raw/GLD.json",
+      "sha256": "6fd0d60eb12d5b1c97e694df59ca7f9c7fb816e1d68b34800f073b36b82bb084",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06"
+      ],
+      "count": 6
+    },
+    {
+      "window": "november_2026",
+      "symbol": "USO",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/USO?period1=1793318400&period2=1794009600&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:46:54.143090+00:00",
+      "file": "november_2026/raw/USO.json",
+      "sha256": "294a5992034e5463b6b020ce229cc3303c8b8eaf037a7f1525285fce22cbdeeb",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06"
+      ],
+      "count": 6
+    },
+    {
+      "window": "november_2026",
+      "symbol": "EEM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EEM?period1=1793318400&period2=1794009600&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:46:58.189448+00:00",
+      "file": "november_2026/raw/EEM.json",
+      "sha256": "0595b0920de410d22d6365586106632dbc80087498a2128743360a4acecd08d8",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06"
+      ],
+      "count": 6
+    },
+    {
+      "window": "november_2026",
+      "symbol": "VNQ",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VNQ?period1=1793318400&period2=1794009600&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:47:00.861787+00:00",
+      "file": "november_2026/raw/VNQ.json",
+      "sha256": "405127251972e2f3233245dcabdc19900983379e8b5e3f5e9527e0f5a8af606b",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-10-30",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04",
+        "2026-11-05",
+        "2026-11-06"
+      ],
+      "count": 6
+    },
+    {
+      "window": "december_2026",
+      "symbol": "SPY",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/SPY?period1=1795996800&period2=1796688000&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:47:03.471383+00:00",
+      "file": "december_2026/raw/SPY.json",
+      "sha256": "4b38cddfa553cba4cbdf40e3186ae6a5830401095a72561241a17c3521e5c311",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "count": 6
+    },
+    {
+      "window": "december_2026",
+      "symbol": "QQQ",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1795996800&period2=1796688000&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:47:06.519703+00:00",
+      "file": "december_2026/raw/QQQ.json",
+      "sha256": "18d59190004911e52e712caaeb1f168218553540e33f4b6a7f191d74e7d73f4d",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "count": 6
+    },
+    {
+      "window": "december_2026",
+      "symbol": "IWM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/IWM?period1=1795996800&period2=1796688000&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:47:10.108216+00:00",
+      "file": "december_2026/raw/IWM.json",
+      "sha256": "388de6ccb2979c331c6d31c3bcec0c9a53c42e319c43c3c82de1d1d00a78f70a",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "count": 6
+    },
+    {
+      "window": "december_2026",
+      "symbol": "TLT",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/TLT?period1=1795996800&period2=1796688000&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:47:12.880714+00:00",
+      "file": "december_2026/raw/TLT.json",
+      "sha256": "50755246d61764f748341c497963dc09b6b891112f63f2bb7f9a188f1cf32bf5",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "count": 6
+    },
+    {
+      "window": "december_2026",
+      "symbol": "GLD",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/GLD?period1=1795996800&period2=1796688000&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:47:15.700561+00:00",
+      "file": "december_2026/raw/GLD.json",
+      "sha256": "c50323140bf6754e8b1cf656acee55c136ca2bc51747ab6b41481172841eb956",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "count": 6
+    },
+    {
+      "window": "december_2026",
+      "symbol": "USO",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/USO?period1=1795996800&period2=1796688000&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:47:20.942602+00:00",
+      "file": "december_2026/raw/USO.json",
+      "sha256": "7a4c9fbcdd1c0c0776b3b7b633cc02cd1e1beec31ddc9c9a838948a0ec0cd613",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "count": 6
+    },
+    {
+      "window": "december_2026",
+      "symbol": "EEM",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/EEM?period1=1795996800&period2=1796688000&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:47:23.346911+00:00",
+      "file": "december_2026/raw/EEM.json",
+      "sha256": "9f050a2e67c105f81cc864259c3b83007074a95385582c9e458d4f99c9e745ab",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "count": 6
+    },
+    {
+      "window": "december_2026",
+      "symbol": "VNQ",
+      "url": "https://query1.finance.yahoo.com/v8/finance/chart/VNQ?period1=1795996800&period2=1796688000&interval=1d",
+      "status": "verified",
+      "http_status": 200,
+      "retrieved_at_utc": "2026-12-18T03:47:25.884180+00:00",
+      "file": "december_2026/raw/VNQ.json",
+      "sha256": "ae25ef3be77ae501b499ba1bf199a5f0c54c4563a4ec92b21bc0e6aae0bca09b",
+      "exchange_timezone": "America/New_York",
+      "currency": "USD",
+      "dates": [
+        "2026-11-30",
+        "2026-12-01",
+        "2026-12-02",
+        "2026-12-03",
+        "2026-12-04",
+        "2026-12-07"
+      ],
+      "count": 6
+    }
+  ],
+  "limitations": "A newly retrieved snapshot of adjusted closes may differ from earlier download vintages; earlier archived forecasts and data are not modified.",
+  "retrieval_finished_at_utc": "2026-12-18T03:47:25.884687+00:00",
+  "complete": true
+}

@@ -1,0 +1,20 @@
+name: Historical research validation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  reproducibility:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-research.txt
+      - run: python -m pip install -r requirements-research.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python -m src.robustness_study --verify --output results/robustness_2026
+      - run: python -m src.robustness_study --output "$RUNNER_TEMP/robustness"
+      - run: python -m src.robustness_study --verify --output "$RUNNER_TEMP/robustness"
+      - run: python -m src.verify_robustness_rebuild results/robustness_2026 "$RUNNER_TEMP/robustness"

@@ -29,6 +29,23 @@ I compare the original three forecasts on the same information cutoff (August 31
 
 I verified 96/96 November and December adjusted prices against the saved 16 provider responses, including all eight ETFs. All 12 earlier archived rounded SPY and USO prices agree to cents; the other 36 earlier rounded prices are not archived for independent comparison. I ran the complete 34-test suite. I measure movement magnitude, not direction, trading profitability or whole-month volatility. I preserve the older dated notes below as historical records; their pending-status statements no longer describe the latest evaluation.
 
+
+## My historical robustness extension — 18 December 2026
+
+I complement my three prospective evaluations with a separate retrospective study: **56 disjoint monthly windows**, **eight assets**, **five methods**, 448 matched asset-window observations and 2,240 assessment scores. I preserve all prospective archives.
+
+| What I examine | My evidence |
+| --- | --- |
+| Matched historical accuracy | [Results dashboard](results/robustness_2026/dashboard.md) |
+| Uncertainty and regimes | [Interval audit](results/robustness_2026/spy_interval_audit.png) · [Regime metrics](results/robustness_2026/regime_metrics.csv) |
+| Dependence-aware comparisons | [Paired block bootstrap](results/robustness_2026/paired_bootstrap_intervals.png) |
+| Cross-asset differences | [Eight-asset visual comparison](results/robustness_2026/cross_asset_metrics.png) |
+| Research design and limitations | [Detailed study](docs/robustness_study_2026.md) |
+| Reproduction | [Configuration](configs/robustness_2026.json) · [Code](src/robustness_study.py) · [Tests](tests/test_robustness_study.py) · [Source and output hashes](results/robustness_2026/manifest.json) |
+
+I observe a 15.6% smaller SPY historical MAE for Ridge + EWMA versus Rolling-20; my exploratory block-bootstrap intervals are close to zero. I do not generalize this result to unseen periods. My 90% nominal Rolling-20 interval contains 53 of 56 SPY outcomes. I pass all 45 local tests and independently rebuild and compare all 11 numerical CSV tables. I keep the local verification distinct from remote CI execution and from a container build.
+
+
 ---
 
 **Update on 8 October 2026:** I initially expected a new download of the same historical series to reproduce my saved prices. When I compared the files, I observed that some adjusted prices differed between download vintages. This showed me why I need to use the preserved original dataset when reproducing the original experiment. I had kept that CSV locally; its SHA-256 exactly matches the original frozen manifest. The verified-original EWMA run selects the same decays and agrees with the reconstruction at the displayed precision. See [the original-data verification report](docs/original_august_verification.md). Earlier freezes remain unchanged.

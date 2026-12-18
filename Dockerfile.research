@@ -1,0 +1,9 @@
+FROM python:3.12-slim
+ENV PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1 MPLCONFIGDIR=/tmp/mpl
+WORKDIR /research
+COPY requirements-research.txt ./
+RUN python -m pip install --no-cache-dir -r requirements-research.txt && useradd --create-home research
+COPY . .
+USER research
+ENTRYPOINT ["python", "-m", "src.robustness_study"]
+CMD ["--output", "/tmp/robustness"]

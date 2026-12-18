@@ -1,0 +1,45 @@
+{
+  "study_id": "retrospective_robustness_2026",
+  "status": "retrospective_research_only",
+  "price_date_count": 2932,
+  "calibration_months": 36,
+  "assessment_months": 56,
+  "assessment_asset_windows": 448,
+  "assessment_model_scores": 2240,
+  "all_model_rows": 3680,
+  "source_sha256": {
+    "data/raw/original_august_verified/adjusted_close.csv": "637fdeb14b482a12b37abef1fce77f5f94b161c3a92ab28b28948dd3736a4c59",
+    "data/raw/yahoo_2026-10-08/nyse_sessions.csv": "7a25e7584c8d4e49b26acaa44cf6384aa8f08a87c03c938fb20372bfd343b98a"
+  },
+  "configuration_sha256": "1adee2bd47b43758bad1388f42e02ade7dbaaf986fdeaabd7f615806a164dc38",
+  "code_sha256": {
+    "src/robustness_study.py": "ba750892049bc1f762e50b98a285f356aafe5631d323d1b163ab3a275d7f26cc",
+    "src/plot_robustness_study.py": "98a6b8d7e5fb6a6563630c337173d1798a89b213530e8b274dcba40bb21dead1",
+    "src/ewma_signal.py": "56b2e5f8c1a3394a7bd5468e8a8544dc9a1ea17e282b2e6dda7e3c0b7b6a2086",
+    "requirements-research.txt": "b7d001fe1a84231e3a465b8ef813f7867baec892456d1139c15c8ab1c404d07f"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit_learn": "1.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "output_sha256": {
+    "asset_metrics.csv": "b0f979d19052b186933ebbc1bce7a785d10b2387c5afe23d06ae2e70b5374376",
+    "cross_asset_metrics.png": "724495101edb41a54f4a90a8d18de0f5e613c38aa164c6cbb01000ddacb0bddc",
+    "dashboard.md": "dbad4a46db21b678b0e2cb87a28597f952abff28ab7618d39d3e7126bbdabc20",
+    "paired_bootstrap.csv": "4fed70a8261dec70fc0395cdb19067db623b48bf40472e70adeb848f62beeb6b",
+    "paired_bootstrap_intervals.png": "3f33f5e496e80c6b3e846a5b026e6ccd29363a9e01dec58265888ccd28419ac4",
+    "regime_metrics.csv": "b2fccccbdae8cf4b4da4f4ec7bffdc0d0e39d3a520ab86d33e2b2b1e89152709",
+    "spy_interval_audit.png": "2a0da0933ea83067de434a6f3857a7ee73bc8929c66db0234e4dac74d9189c43",
+    "windows_EEM.csv": "88b059a2f1706ace4b2b52d9551fe3436a65b446b13507667c587535e3024f58",
+    "windows_GLD.csv": "d69d2723df21a3821149a7f3cf2e9206fa226e459933adad2db69af389f1bd59",
+    "windows_IWM.csv": "162ea3603244fc3ae557ab88998c61f941975c4f92365979cb749c9502b7498e",
+    "windows_QQQ.csv": "4de72b7bacb2950e1c007e39dff09632501e2237b350cf16368ab6486bf812cc",
+    "windows_SPY.csv": "52f0123a995c75ace8c33d64be9dcc2da13fbf27651250f07cce6d2230b57d3f",
+    "windows_TLT.csv": "b9f6e13ad030a6a6c3e6a9039f9230965698401314cf65f38b1d76466693e2f5",
+    "windows_USO.csv": "c4de6e5398c5cffcb3ea5373e2a3cd74d05addb2148192b132eedaed5b24a144",
+    "windows_VNQ.csv": "029a3c1ac5f98db628dab3f334d4badd2de2966af59ca235bbb5f455a3f97dd8"
+  }
+}
